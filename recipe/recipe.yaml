@@ -27,6 +27,7 @@ requirements:
     - python >=${{ python_min }}
     - click
     - numpy
+    - packaging >=23.2
     - rich
 
 tests:

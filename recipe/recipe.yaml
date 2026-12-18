@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: rgpycrumbs
-  version: "1.16.1"
+  version: "1.17.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/r/rgpycrumbs/rgpycrumbs-${{ version }}.tar.gz
-  sha256: 6b1f2aa165da3e1b821aea32dbac4956c42b813e1d09b61034a383ef91c2dd91
+  sha256: 14de8967bf35e86e4777a05265d08b3d058e88e1d667723f7b89dde52af4a058
 
 build:
   noarch: python
